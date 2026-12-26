@@ -12,3 +12,7 @@ output.write_text(ENTRY + "\n", encoding="utf-8")
 output.chmod(0o644)
 # End of entry.
 # End of entry.
+# Revision alpha for makefun-cheeseburger-recipe.
+# Revision beta for makefun-cheeseburger-recipe.
+# Revision alpha for makefun-cheeseburger-recipe.
+# Revision beta for makefun-cheeseburger-recipe.
